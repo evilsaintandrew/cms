@@ -1,1 +1,4 @@
 *.zip filter=lfs diff=lfs merge=lfs -text
+
+# Keep this archive as a regular file so plain clones and ZIP downloads work
+sublime_text_build_4215_x64.zip !filter !diff !merge -text
